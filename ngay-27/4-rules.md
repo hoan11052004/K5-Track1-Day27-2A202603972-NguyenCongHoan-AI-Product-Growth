@@ -1,49 +1,45 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Tại cùng một kỳ chốt, ưu tiên luật vượt ngưỡng đỏ trước luật cảnh báo vàng; nếu cùng mức thì theo thứ tự 1 đến 5. Chỉ xét luật có đủ cửa sổ và mẫu.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L1 ⏹
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+- NẾU: L1 <30%
+- TRONG: 2 nhóm kích hoạt tuần liên tiếp đã đủ 14 ngày
+- VÀ: mỗi nhóm có ít nhất 50 tài khoản
+- THÌ: Đóng băng phần tăng ngân sách quảng cáo và mời 5 người không quay lại kể về cuộc họp kế tiếp.
+- KHÔNG THÌ: Không mua thêm lượt cài để bù người bỏ dùng.
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 2 · L2
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: L2 <45%
+- TRONG: 2 nhóm đăng ký tuần liên tiếp đã đủ 7 ngày
+- VÀ: mỗi nhóm có ít nhất 50 tài khoản
+- THÌ: Sửa bước nhập cuộc họp đầu tiên và chạy thử với 5 đăng ký mới.
+- KHÔNG THÌ: Không tính mở app hoặc xem biên bản mẫu là kích hoạt.
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · O1 ⏹
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: O1 >85.000đ/người dùng nặng/tháng
+- TRONG: 1 tháng đã chốt
+- THÌ: Dừng xử lý lặp với cùng tệp và cấu hình; trả lại biên bản đã tạo.
+- KHÔNG THÌ: Không cắt thời lượng cuộc họp thật cho tất cả khách trả phí.
+
+## Luật 4 · O2 ⏹
+
+- NẾU: O2 >29.000đ/người trả phí/tháng
+- TRONG: 1 tháng đã chốt
+- THÌ: Dừng tác vụ AI tùy chọn tốn nhất trên gói hiện tại và giữ luồng tạo biên bản chính.
+- KHÔNG THÌ: Không hạ chất lượng mọi biên bản chỉ để giảm hóa đơn.
+
+## Luật 5 · G1
+
+- NẾU: G1 >5,63%
+- TRONG: 1 tháng đã chốt
+- VÀ: có ít nhất 30 khách trả phí ở đầu kỳ
+- THÌ: Gọi 5 khách vừa rời, ghi lý do và chọn một lỗi có thể sửa trong tuần.
+- KHÔNG THÌ: Không giảm giá đồng loạt cho người còn dùng.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi thử giảm O1 hoặc O2, L2 của nhóm thử phải ≥45% sau 7 ngày và không thấp hơn nhóm đối chứng cùng tuần; trượt một điều kiện thì hoàn tác thử nghiệm.

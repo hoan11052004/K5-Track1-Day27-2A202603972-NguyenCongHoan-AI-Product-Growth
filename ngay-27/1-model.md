@@ -1,31 +1,28 @@
 # Trạm 1 · Chốt mô hình và lấy bộ chỉ số
 
-Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực tế hôm nay**, không theo kế hoạch năm sau. Giữ nguyên chữ trước dấu `:` để script đọc được.
-
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Cá nhân mua gói tháng 99.000đ khi cần dùng nhiều hơn ba cuộc họp miễn phí.
+- Ai dùng: Người dự họp đưa cuộc họp của mình vào app và nhận biên bản.
+- Chạm người dùng cuối: Keeply tiếp xúc trực tiếp qua app từ đăng ký, tạo biên bản đến thanh toán.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Keeply là B2C vì cá nhân tự cài app để ghi biên bản cho mình, tự quyết định mua gói và tương tác trực tiếp với Keeply sau mỗi cuộc họp.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
+Bảng ghi nguồn có thể dùng trong tình huống Keeply. Deck LMS chưa có trong bộ tài liệu đã đọc nên chưa xác nhận bảng bao phủ toàn bộ slide B2C.
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| L1 · Giữ chân tuần 1 | Chưa đo được, làm được trong 2 tuần | Ghép lần tạo biên bản thật đầu tiên với lần tạo tiếp ở ngày 7–13 theo tài khoản. |
+| L2 · Kích hoạt 7 ngày | Chưa đo được, làm được trong 2 tuần | Ghép thời điểm đăng ký với sự kiện tạo biên bản thành công, tách dữ liệu mẫu. |
+| O1 · Chi phí AI nhóm dùng nặng | Đo được hôm nay | Khối 1 có bình quân tháng của nhóm 10% dùng nặng. Dự phóng tuần cần log phút họp và phí nhà cung cấp theo tài khoản. |
+| O2 · Chi phí AI mỗi người trả phí | Đo được hôm nay | Khối 1 có mức bình quân của nhóm trả phí. Khi vận hành, nối hóa đơn AI với trạng thái gói. |
+| O3 · Chuyển miễn phí sang trả phí 30 ngày | Chưa đo được, làm được trong 2 tuần | Ghép nguồn quảng cáo với lần thanh toán đầu của nhóm đăng ký đã đủ 30 ngày. |
+| G1 · Churn trả phí tháng | Đo được hôm nay | Báo cáo thuê bao theo nhóm còn quyền đầu kỳ và hết quyền cuối kỳ. |
+| G2 · Hoàn vốn CAC | Đo được hôm nay | Có thể ước tính từ giá, CAC và chi phí AI trực tiếp trong Khối 1. |
+| Chi phí AI mỗi người miễn phí | Đo được hôm nay | Khối 1 cho 2.500đ/người/tháng. Cần số người miễn phí để phân bổ trợ giá sang người mua. |
+| LTV thực thu theo kênh | Chưa biết cách đo | Chưa có lịch sử đầy đủ của nhiều nhóm khách đến hết vòng đời. |
